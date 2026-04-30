@@ -1,0 +1,22 @@
+[package]
+name = "shell-zone"
+version = "1.0.0"
+edition = "2021"
+authors = ["Jennofrie Daguil"]
+license = "MIT"
+description = "Multi-protocol reverse shell toolkit for authorized penetration testing"
+readme = "README.md"
+repository = "https://github.com/jennofrie/Shell-Zone"
+
+[[bin]]
+name = "shell-zone"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+base64 = "0.22"
+hex = "0.4"
+urlencoding = "2"
+colored = "2"
+rand = "0.8"
+chrono = "0.4"
